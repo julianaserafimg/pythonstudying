@@ -20,9 +20,11 @@ CATEGORIAS ANALISADAS:
 - Violência policial - violência policial contra o exercício do baixo meretrício, associado à higienização urbana
 
 CÓDIGO:
-
 ```python
 import pandas as pd
+
+# categorias construídas a partir da análise de conteúdo (Bardin)
+# unidades de registro = palavras e expressões com núcleo de sentido
 
 categorias = {
     "invisibilizacao_violencia": [
@@ -60,21 +62,28 @@ categorias = {
 
 Informacoes_coletadas = []
 
+print("Digite as falas (ou 'sair' para encerrar):\n")
+
 while True:
-    fala = input("Digite a fala da entrevista aqui (ou digite sair): ")
+    fala = input("Fala: ")
+
     if fala.lower() == "sair":
         break
-    falatratada = fala.lower()
+
+    falatratada = fala.lower()  # padronizo para facilitar a busca
     categorias_encontradas = []
     palavras_encontradas = []
+
     for nome_categoria, palavras in categorias.items():
         for palavra in palavras:
             if palavra in falatratada:
                 categorias_encontradas.append(nome_categoria)
                 palavras_encontradas.append(palavra)
-                break
+                break  # evita repetir a mesma categoria várias vezes
+
     if not categorias_encontradas:
         categorias_encontradas = ["sem_categoria"]
+
     Informacoes_coletadas.append({
         "fala": fala,
         "categorias": ", ".join(categorias_encontradas),
@@ -83,4 +92,5 @@ while True:
 
 df = pd.DataFrame(Informacoes_coletadas)
 df.to_excel("falas_categorizadas.xlsx", index=False)
-print("Arquivo salvo: falas_categorizadas.xlsx")
+
+print("Pronto! Arquivo salvo como 'falas_categorizadas.xlsx'")
