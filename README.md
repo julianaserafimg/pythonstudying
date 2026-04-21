@@ -20,12 +20,6 @@ A partir de categorias previamente definidas, o programa identifica palavras-cha
 ⚙️ Funcionalidades
 Leitura de falas digitadas pelo usuário 
 (a partir da leitura e realização manual de unidades de registro e categorizações)
-Classificação em categorias temáticas
-Geração de tabela com os resultados
-💻 Exemplo de lógica utilizada
-for categoria, palavras in categorias.items():
-    if any(palavra in fala for palavra in palavras):
-        return categoria
 
 📁 Código completo em: analisador_entrevistas/analisador_de_entrevistas.py
 
