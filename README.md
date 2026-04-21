@@ -15,7 +15,7 @@ Este repositório registra minha evolução na programação, desde exercícios 
 
 Este projeto foi desenvolvido como suporte para análise de conteúdo em pesquisa acadêmica.
 
-A partir de categorias previamente definidas, o programa identifica palavras-chave em falas e realiza uma categorização automática, auxiliando na organização dos dados qualitativos.
+A partir de categorias previamente definidas e unidades de registro previamente identificadas, o script categoriza falas após serem digitadas.
 
 ⚙️ Funcionalidades
 Leitura de falas digitadas pelo usuário 
