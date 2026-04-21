@@ -1,12 +1,12 @@
-Python Studying
+🐍 Python Studying
 
-🌸Juliana Serafim G. Rocha
+🌸 Juliana Serafim G. Rocha
 
 Repositório dedicado ao meu processo de aprendizagem em Python, reunindo exercícios práticos e pequenos projetos.
 
 🎯 Sobre
 
-Sou formada em Psicologia e mestra em Ciências Sociais, e venho utilizando Python como ferramenta de apoio em pesquisas qualitativas, especialmente na organização e sistematização de entrevistas segundo a análise de conteúdo (Bardin).
+Sou formada em Psicologia e mestra em Ciências Sociais, e venho utilizando Python como ferramenta de apoio em pesquisas qualitativas, especialmente na organização e sistematização de entrevistas a partir da análise de conteúdo (Bardin).
 
 Este repositório registra minha evolução na programação, desde exercícios básicos até aplicações voltadas ao meu campo de pesquisa.
 
@@ -15,20 +15,22 @@ Este repositório registra minha evolução na programação, desde exercícios 
 
 Este projeto foi desenvolvido como suporte para análise de conteúdo em pesquisa acadêmica.
 
-A partir de categorias previamente definidas e unidades de registro previamente identificadas, o script categoriza falas após serem digitadas.
+A partir de categorias previamente definidas e unidades de registro identificadas, o script realiza a associação de falas a categorias com base na presença de palavras-chave.
 
 ⚙️ Funcionalidades
-Leitura de falas digitadas pelo usuário 
-(a partir da leitura e realização manual de unidades de registro e categorizações)
+Leitura de falas digitadas pelo usuário
+Busca por palavras-chave (unidades de registro)
+Associação das falas às categorias correspondentes
 
-📁 Código completo em: analisador_entrevistas/analisador_de_entrevistas.py
+📁 Código completo em:
+analisador_entrevistas/analisador_de_entrevistas.py
 
-Linguagem que estou aprendendo: Python
-
+🧠 Linguagem em aprendizagem
+Python
 📌 Objetivos
 Desenvolver lógica de programação
-
-
+Aplicar Python em pesquisas qualitativas
+Aprimorar organização e análise de dados
 ✨ Observações
-Esse repositório é apenas para refletir meus estudos ao longo do tempo!
 
+Este repositório tem como objetivo refletir meu processo de aprendizagem ao longo do tempo.
