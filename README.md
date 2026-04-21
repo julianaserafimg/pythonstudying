@@ -27,9 +27,8 @@ Linguagem que estou aprendendo: Python
 
 📌 Objetivos
 Desenvolver lógica de programação
-Aprender organização de projetos em Python
-Aplicar programação em pesquisas acadêmicas
-Evoluir gradualmente na área de tecnologia
+
+
 ✨ Observações
 Esse repositório é apenas para refletir meus estudos ao longo do tempo!
 
