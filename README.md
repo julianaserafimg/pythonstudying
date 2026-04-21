@@ -43,7 +43,7 @@ categorias = {
 }
 
 # Aqui é onde estarão os resultados. As falas vão sendo adicionadas aqui
-Informações_coletadas = []
+Informacoes_coletadas = []
 
 # utilizo o while True para criar um loop pedindo uma fala, dessa forma pude colar as falas de entrevistas transcritas para procurar categorias que norteassem minha análise (devidamente já estabelecidas)
 while True:
@@ -52,10 +52,10 @@ while True:
     if fala.lower() == "sair":
         break
 
-# Converte a fala para letras minúsculas, para que a busca por palavras anteriormente descritas nas falas das entrevistas não seja prejudicada por diferenças entre letras maiúsculas e minúsculas.
-
+    # Converte a fala para letras minúsculas, para que a busca por palavras anteriormente descritas nas falas das entrevistas não seja prejudicada por diferenças entre letras maiúsculas e minúsculas.
     falatratada = fala.lower()
-# Cada fala começa com listas vazias de categorias encontradas e palavras encontradas.
+    
+    # Cada fala começa com listas vazias de categorias encontradas e palavras encontradas.
     categorias_encontradas = []
     palavras_encontradas = []
 
@@ -72,13 +72,13 @@ while True:
         categorias_encontradas = ["sem_categoria"]
 
     # o resultado aqui é salvo
-    dados.append({
+    Informacoes_coletadas.append({
         "fala": fala,
         "categorias": ", ".join(categorias_encontradas),
         "palavras_encontradas": ", ".join(palavras_encontradas)
     })
 
 # aqui transformo os resultados objetivos em uma tabela
-df = pd.DataFrame(dados)
+df = pd.DataFrame(Informacoes_coletadas)
 df.to_excel("falas_categorizadas.xlsx", index=False)
 print("Arquivo salvo: falas_categorizadas.xlsx")
