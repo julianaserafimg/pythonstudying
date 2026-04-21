@@ -1,4 +1,3 @@
-# pythonstudying
 import pandas as pd
 
 categorias = {
