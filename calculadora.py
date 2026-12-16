@@ -18,7 +18,7 @@ def dividir(a, b):
 
 def calculadora():
     while True:
-        print("\n--- CALCULADORA ---")
+        print("Calculadora")
         print("1 - Somar")
         print("2 - Subtrair")
         print("3 - Multiplicar")
