@@ -1,4 +1,3 @@
-
 def somar(a, b):
     return a + b
 
@@ -13,7 +12,7 @@ def multiplicar(a, b):
 
 def dividir(a, b):
     if b == 0:
-        return "Não é possível dividir por zero."
+        raise ZeroDivisionError("Não é possível dividir por zero.")
     return a / b
 
 
@@ -51,8 +50,11 @@ def calculadora():
 
             print(f"Resultado: {resultado}")
 
+        except ZeroDivisionError as erro:
+            print(erro)
+
         except ValueError:
-            print("Digite apenas números válidos.")
+            print("Digite um número válido!")
 
 
 calculadora()
