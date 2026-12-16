@@ -22,8 +22,7 @@ Leitura de falas digitadas pelo usuário
 Busca por palavras-chave (unidades de registro)
 Associação das falas às categorias correspondentes
 
-📁 Código completo em:
-analisador_entrevistas/analisador_de_entrevistas.py
+📁 Código completo em:  analisador_de_entrevistas.py
 
 🧠 Linguagem em aprendizagem
 Python
