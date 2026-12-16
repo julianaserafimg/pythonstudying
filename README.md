@@ -33,3 +33,15 @@ Aprimorar organização e análise de dados
 ✨ Observações
 
 Este repositório tem como objetivo refletir meu processo de aprendizagem ao longo do tempo.
+
+## 📈 Progresso
+
+| Exercício / Projeto | O que aprendi | Status |
+|---|---|---|
+| Calculadora | Operações básicas e entrada de dados | ✅ Concluído |
+| Criar um quadrado | Laços de repetição e desenho com texto | ✅ Concluído |
+| Média de números | Acumulador e cálculo de média | ✅ Concluído |
+| Menu principal | Condicionais e organização do programa | ✅ Concluído |
+| Analisador de Entrevistas | Dicionários, listas, pandas e exportação para Excel | 🚀 Projeto em destaque |
+
+
