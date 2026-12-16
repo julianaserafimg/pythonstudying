@@ -1,47 +1,17 @@
-🐍 Python Studying
+Sobre
 
-🌸 Juliana Serafim G. Rocha
+Meu nome é Juliana Serafim G. Rocha, e este repositório é dedicado aos meus estudos da linguagem de programação Python. Sou psicóloga de formação e mestra em Ciências Sociais. Durante minha pesquisa, fiz um código que me auxiliou na análise de entrevistas. Nesse pequeno projeto, é possível inserir as falas das entrevistas e filtrar categorias previamente feitas por meio da análise de conteúdo (Bardin).
 
-Repositório dedicado ao meu processo de aprendizagem em Python, reunindo exercícios práticos e pequenos projetos.
+Este repositório registra minha evolução na programação.
 
-🎯 Sobre
+Analisador de entrevistas
 
-Sou formada em Psicologia e mestra em Ciências Sociais, e venho utilizando Python como ferramenta de apoio em pesquisas qualitativas, especialmente na organização e sistematização de entrevistas a partir da análise de conteúdo (Bardin).
+Este projeto foi desenvolvido como suporte para a análise de conteúdo em pesquisa acadêmica (pesquisa qualitativa). Funciona a partir das categorias previamente selecionadas por meio da leitura flutuante. Busca unidades de registro a partir de palavras-chave e realiza a associação das falas às categorias correspondentes.
 
-Este repositório registra minha evolução na programação, desde exercícios básicos até aplicações voltadas ao meu campo de pesquisa.
+📁 Código completo em: analisador_de_entrevistas.py
 
-📊 Projeto em destaque
-🔎 Analisador de Entrevistas
+Este repositório tem como objetivo refletir meu processo de aprendizagem ao longo do tempo, trazendo alguns exercícios e problemas resolvidos utilizando lógica de programação em Python.
 
-Este projeto foi desenvolvido como suporte para análise de conteúdo em pesquisa acadêmica.
 
-A partir de categorias previamente definidas e unidades de registro identificadas, o script realiza a associação de falas a categorias com base na presença de palavras-chave.
-
-⚙️ Funcionalidades
-Leitura de falas digitadas pelo usuário
-Busca por palavras-chave (unidades de registro)
-Associação das falas às categorias correspondentes
-
-📁 Código completo em:  analisador_de_entrevistas.py
-
-🧠 Linguagem em aprendizagem
-Python
-📌 Objetivos
-Desenvolver lógica de programação
-Aplicar Python em pesquisas qualitativas
-Aprimorar organização e análise de dados
-✨ Observações
-
-Este repositório tem como objetivo refletir meu processo de aprendizagem ao longo do tempo.
-
-## 📈 Progresso
-
-| Exercício / Projeto | O que aprendi | Status |
-|---|---|---|
-| Calculadora | Operações básicas e entrada de dados | ✅ Concluído |
-| Criar um quadrado | Laços de repetição e desenho com texto | ✅ Concluído |
-| Média de números | Acumulador e cálculo de média | ✅ Concluído |
-| Menu principal | Condicionais e organização do programa | ✅ Concluído |
-| Analisador de Entrevistas | Dicionários, listas, pandas e exportação para Excel | 🚀 Projeto em destaque |
 
 
